@@ -1,0 +1,34 @@
+Una API RESTful es un conjunto de reglas y estándares (un estilo arquitectónico llamado Transferencia de Estado Representacional o REST) que permite la comunicación segura entre sistemas informáticos a través de Internet para intercambiar datos. Funciona mediante el protocolo HTTP, utiliza formatos estándar como JSON para el intercambio de información y permite que los clientes soliciten y manipulen datos (recursos) utilizando métodos como GET, POST, PUT y DELETE. 
+
+¿Cómo funciona?
+1. Cliente-Servidor:
+La comunicación se basa en un modelo cliente-servidor, donde un cliente (por ejemplo, una aplicación web o móvil) envía solicitudes a un servidor. 
+
+2. HTTP:
+Se utilizan los métodos estándar del protocolo HTTP para indicar la acción que se desea realizar sobre un recurso. 
+GET: Para obtener datos de un recurso. 
+POST: Para crear un nuevo recurso. 
+PUT: Para actualizar un recurso existente. 
+DELETE: Para eliminar un recurso. 
+
+3. Recursos y Puntos de Acceso (Endpoints):
+Los datos o funcionalidades se organizan en "recursos" (como un libro o una lista de cuentas) a los que se accede a través de "puntos de acceso" o "endpoints", que son URLs específicas. 
+
+4. Sin Estado (Stateless):
+Cada solicitud del cliente al servidor debe contener toda la información necesaria para que el servidor pueda entenderla y procesarla. No se mantiene ningún estado entre solicitudes. 
+
+5. Formato de Datos:
+La información se transfiere en formatos claros y estandarizados, comúnmente usando JSON (JavaScript Object Notation). 
+
+Usos comunes:
+- Intercambio de datos:
+Permiten que diferentes aplicaciones se comuniquen e intercambien datos de forma eficiente. 
+
+- Integración de servicios:
+Facilitan la conexión entre aplicaciones internas y externas, como el sistema de contabilidad y el de un banco. 
+
+-Aplicaciones web y móviles:
+Son la base de muchas aplicaciones que necesitan interactuar con servicios web. 
+
+-Arquitecturas de Microservicios:
+Conectan y permiten la comunicación entre diferentes componentes en sistemas distribuidos. 

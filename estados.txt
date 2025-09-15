@@ -1,0 +1,11 @@
+200 ok. Solicitud procesada exitosamente
+201 ok. Solicitud procesada y se ha creado un nuevo recurso
+202 solicitud aceptada pero todavia no se ha terminado de procesar, aunque se va a procesar
+203 ok. Solictud procesada, encabesado modificada por un proxy
+204 ok. Solicitud procesada, respuesta sin contenido (NO CONTEN)
+
+304 ok (200) de cache para solicitudes frecuentes
+
+404 Recurso no encontrado
+
+500 Error interno del servidor web
